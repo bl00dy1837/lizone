@@ -3610,8 +3610,6 @@ amag-fba.li.
 amag-import.li.
 amag-jahreswagen.li.
 amag-leasing.li.
-amag-logistics.li.
-amag-logistik.li.
 amag-occasionen.li.
 amag-online-shop.li.
 amag-onlineshop.li.
@@ -3634,8 +3632,6 @@ amagaward.li.
 amagcharge.li.
 amagfamilybusinessaward.li.
 amagfba.li.
-amaglogistics.li.
-amaglostik.li.
 amagoccasion.li.
 amagoccasionen.li.
 amagonlineshop.li.
@@ -3910,7 +3906,6 @@ anb.li.
 anbe.li.
 anbieter.li.
 anc.li.
-anceschi.li.
 ancestry.li.
 anchor.li.
 anchorage.li.
@@ -4675,6 +4670,7 @@ archer.li.
 archers.li.
 archery.li.
 archetype.li.
+archi.li.
 archicad.li.
 archimagazine.li.
 architects.li.
@@ -4687,7 +4683,6 @@ architektur-atelier.li.
 architektur.li.
 architekturatelier.li.
 architekturbuero.li.
-architekturfotografie.li.
 architekturhasler.li.
 architekturwao.li.
 architeqtur.li.
@@ -4852,7 +4847,6 @@ aromacity.li.
 aromaking.li.
 aromasense.li.
 aromatabs.li.
-aromatec.li.
 aromatherapie.li.
 arosa-lenzerheide.li.
 arosalenzerheide.li.
@@ -5323,6 +5317,7 @@ athleta.li.
 athletenhalle.li.
 athletics.li.
 athome.li.
+ati.li.
 atian.li.
 atianfoundation.li.
 atighi.li.
@@ -7425,7 +7420,6 @@ beltramini.li.
 beluga-online.li.
 beluga.li.
 belugaprime.li.
-belvistasecuritiesfund.li.
 belvoircapital.li.
 bema.li.
 bemapro.li.
@@ -8220,6 +8214,7 @@ bilgi.li.
 bili.li.
 bilibi.li.
 bilibili.li.
+bilien.li.
 bilk.li.
 bill-body.li.
 bill-me.li.
@@ -9307,8 +9302,6 @@ bonsai-reefs.li.
 bonsai-reefscapes.li.
 bonsai-scapes.li.
 bonsai.li.
-bonsol.li.
-bonsolcafe.li.
 bont.li.
 bontenackels.li.
 bonterra-bau.li.
@@ -9383,6 +9376,7 @@ booztlet.li.
 booztoutlet.li.
 bop.li.
 bopa-consulting.li.
+boping.li.
 bor.li.
 bora.li.
 boracay.li.
@@ -10407,6 +10401,7 @@ burl.li.
 burlington-fashion.li.
 burlington.li.
 burlingtonfashion.li.
+burmester.li.
 burn.li.
 burner.li.
 burnhard.li.
@@ -10416,7 +10411,6 @@ burrito.li.
 burst.li.
 burthswiss.li.
 burtscher.li.
-bus-center.li.
 bus-mieten.li.
 bus-screens.li.
 bus-werbung.li.
@@ -10669,6 +10663,7 @@ c0nc0rdla.li.
 c0ncordia.li.
 c0ncordla.li.
 c10.li.
+c10k.li.
 c11.li.
 c14.li.
 c1k.li.
@@ -11828,7 +11823,6 @@ chaine.li.
 chairman.li.
 chakra.li.
 chalaupka.li.
-chalet.li.
 chalets.li.
 challenge.li.
 challenger.li.
@@ -15736,7 +15730,6 @@ dewan.li.
 dewars.li.
 dewave.li.
 dewberry.li.
-dewen.li.
 dewi.li.
 dewitt.li.
 dex.li.
@@ -16526,7 +16519,6 @@ dnx.li.
 dny.li.
 do-business.li.
 doa.li.
-doacore.li.
 doar.li.
 dob.li.
 dobermann.li.
@@ -17070,7 +17062,6 @@ drel.li.
 drenpa.li.
 drescher.li.
 drescheweg.li.
-drescheweg6.li.
 dresdner-bank.li.
 dresdnerbank.li.
 dresscode-performance.li.
@@ -17078,6 +17069,7 @@ dresscodeperformance.li.
 dressyourparents.li.
 drew.li.
 drews.li.
+drex.li.
 dreyer.li.
 dreyfusbank.li.
 dreyfusbanquiers.li.
@@ -17641,6 +17633,7 @@ eaglewind.li.
 eai.li.
 eal.li.
 ealuma.li.
+eam.li.
 eamazon.li.
 eamsfl.li.
 ean.li.
@@ -18296,7 +18289,6 @@ einkaufszenter.li.
 einlagensicherung.li.
 einliechtensteiner.li.
 einofenhaus.li.
-einpresselemente.li.
 einrahmungen.li.
 eins.li.
 einsa.li.
@@ -19428,7 +19420,6 @@ ertsd.li.
 erv.li.
 ervu.li.
 erwachsenenbildung.li.
-erwachsenenschwimmen.li.
 erwan.li.
 erwilo.li.
 erwinhaes.li.
@@ -21402,6 +21393,7 @@ finanzen-steuern.li.
 finanzen.li.
 finanzierung.li.
 finanzierungen.li.
+finanzjobs.li.
 finanzkontrolle.li.
 finanzlexikon.li.
 finanzmarkt.li.
@@ -21642,7 +21634,6 @@ first-elf.li.
 first-fep.li.
 first-responder.li.
 first-salt.li.
-first-security.li.
 first-sentier-group.li.
 first-sentier-investors-group.li.
 first-webhosting.li.
@@ -21674,7 +21665,6 @@ firstnode.li.
 firstnotar.li.
 firstnotary.li.
 firstquantumbank.li.
-firstsecurity.li.
 firstsentiergroup.li.
 firstsentierinvestors.li.
 firstsentierinvestorsgroup.li.
@@ -22402,6 +22392,7 @@ footballerista.li.
 footballismore.li.
 footflexx.li.
 footiq.li.
+footjob.li.
 footlocker.li.
 footlogix.li.
 footprints.li.
@@ -23009,7 +23000,6 @@ friesen.li.
 friesenpferdeverein.li.
 friess.li.
 frigerio.li.
-frigg.li.
 frigi.li.
 frigo-trans.li.
 frigo.li.
@@ -23756,7 +23746,6 @@ garagetemper.li.
 garagevogt.li.
 garagewille.li.
 garant.li.
-garantie-reifen.li.
 garbade.li.
 garbe.li.
 garcia-bau.li.
@@ -24534,10 +24523,8 @@ gfb-training.li.
 gfb.li.
 gfd.li.
 gfdse.li.
-gfe-fund.li.
 gfe-pool-sauna.li.
 gfe-spa.li.
-gfef-fund.li.
 gfeller.li.
 gff.li.
 gfh.li.
@@ -24955,8 +24942,6 @@ globalmatix.li.
 globalmc.li.
 globalnet.li.
 globalnetzero.li.
-globalnewmobility.li.
-globalnewmobilityfund.li.
 globalservices.li.
 globalsign.li.
 globalsolutions.li.
@@ -26320,7 +26305,6 @@ gymbeam.li.
 gymleco.li.
 gymmonster.li.
 gymnasium.li.
-gymnastikverein.li.
 gymshark.li.
 gyn.li.
 gynpraxis.li.
@@ -26347,7 +26331,6 @@ h-o-m.li.
 h-of.li.
 h-p.li.
 h-u-m-rueegg.li.
-h0m3.li.
 h0me.li.
 h0st.li.
 h0tline.li.
@@ -27929,6 +27912,7 @@ hindujabank.li.
 hine.li.
 hinkelsteiner.li.
 hinni.li.
+hinowaspareparts.li.
 hint.li.
 hinterberger.li.
 hinterdorf.li.
@@ -28435,7 +28419,6 @@ homesign.li.
 homesigner.li.
 homesigner24.li.
 homesigners.li.
-homestagerin.li.
 homestead.li.
 homestreet.li.
 homesuisse.li.
@@ -29525,6 +29508,7 @@ idch.li.
 idda.li.
 iddglobal.li.
 iddparts.li.
+iddqd.li.
 ide.li.
 idea-anstalt.li.
 idea.li.
@@ -29850,7 +29834,6 @@ illuminosity.li.
 illusion.li.
 illustore.li.
 illustration.li.
-illycafe.li.
 ilm.li.
 ilmag.li.
 ilmarinen.li.
@@ -29865,7 +29848,6 @@ iloveli.li.
 iloveporn.li.
 ilovewater.li.
 iloveyou.li.
-ilpiemontese.li.
 ilr.li.
 ilry.li.
 ils.li.
@@ -31445,6 +31427,7 @@ iwt.li.
 iwu.li.
 ix2w.li.
 ixcloud.li.
+ixfm.li.
 ixi.li.
 ixo.li.
 ixoris.li.
@@ -33833,6 +33816,7 @@ kingcross.li.
 kingdome.li.
 kinggs.li.
 kingkebab.li.
+kingkebap.li.
 kingofdrinks.li.
 kingofwear.li.
 kingpizza.li.
@@ -34057,6 +34041,7 @@ klauser.li.
 klaustschuetscher.li.
 klavierlehrer.li.
 klavierstimmen.li.
+klaxon.li.
 klay.li.
 kle.li.
 klearly.li.
@@ -35572,7 +35557,6 @@ laguna-bay.li.
 lah.li.
 lahitapiola.li.
 lahitapiolrahoitus.li.
-lahla.li.
 lahni.li.
 lai.li.
 laia.li.
@@ -35580,6 +35564,7 @@ laiel.li.
 laikapstak.li.
 laila.li.
 lain.li.
+laio.li.
 lair.li.
 lais.li.
 lak.li.
@@ -36657,7 +36642,6 @@ li3.li.
 li4.li.
 lia.li.
 liacht.li.
-liachtastei.li.
 liachtbild.li.
 liachtbleck.li.
 liact.li.
@@ -36742,7 +36726,6 @@ licht-quelle.li.
 licht-raum.li.
 licht.li.
 lichtarbeit.li.
-lichtastei.li.
 lichtblick-nicaragua.li.
 lichtblick.li.
 lichtblick4you.li.
@@ -38902,7 +38885,6 @@ lzuey.li.
 lzy.li.
 m-a-c.li.
 m-advokatur.li.
-m-and-a.li.
 m-and-s.li.
 m-bank.li.
 m-bill.li.
@@ -38996,6 +38978,7 @@ macb.li.
 macbor.li.
 macchi.li.
 macchiaro.li.
+macchineinuti.li.
 maccigo.li.
 maccosmetics.li.
 macfly.li.
@@ -39792,7 +39775,6 @@ marock.li.
 marogg-architekten.li.
 marogg.li.
 maroggag.li.
-marohm.li.
 marok.li.
 maron.li.
 maroni.li.
@@ -41464,6 +41446,7 @@ mikenel.li.
 mikeoma.li.
 mikev.li.
 mikevogt.li.
+miki-diary.li.
 mikic.li.
 mikihaus.li.
 mikro.li.
@@ -42036,7 +42019,6 @@ mockups.li.
 mocoaching.li.
 mod-it.li.
 mod.li.
-moda.li.
 modals.li.
 modamoldova.li.
 mode.li.
@@ -43118,6 +43100,7 @@ my-parcel.li.
 my-pharmacy.li.
 my-pizza.li.
 my-post-24.li.
+my-skincare.li.
 my-sponsor.li.
 my-start-up.li.
 my-stella.li.
@@ -43749,6 +43732,7 @@ natixis-liechtenstein.li.
 natixis.li.
 natixisliechtenstein.li.
 nato.li.
+natour.li.
 natr.li.
 natre.li.
 natter.li.
@@ -44428,7 +44412,6 @@ nextonline.li.
 nextplay.li.
 nextplayam.li.
 nextsale.li.
-nextstepit.li.
 nextthrill.li.
 nexttruss.li.
 nexum-recovery.li.
@@ -44731,6 +44714,7 @@ nissin.li.
 nit.li.
 nite.li.
 nitecaps.li.
+nitor.li.
 nitrado.li.
 nitram.li.
 nitsche.li.
@@ -44765,6 +44749,7 @@ njgbc.li.
 nji.li.
 njit.li.
 njk.li.
+njn.li.
 njobs.li.
 njourney.li.
 njrth.li.
@@ -46089,7 +46074,6 @@ olllle.li.
 ollynoa.li.
 olm.li.
 olma.li.
-olmecs.li.
 olmero.li.
 olmesartan.li.
 olmetec.li.
@@ -48559,7 +48543,6 @@ phios.li.
 phish.li.
 phiyenoehri.li.
 phmgmt.li.
-phn.li.
 phnet.li.
 pho.li.
 phoebe.li.
@@ -49378,7 +49361,6 @@ pocketsandwich.li.
 pocketsizeme.li.
 pocketweb.li.
 pocoloco.li.
-pocolocoshop.li.
 pocoverde.li.
 poct.li.
 poctato.li.
@@ -49451,6 +49433,7 @@ pokertour.li.
 pokertournament.li.
 pokerturnier.li.
 poki.li.
+pokito.li.
 pol.li.
 polar.li.
 polar55.li.
@@ -51935,6 +51918,7 @@ rdm.li.
 rdns.li.
 rdp.li.
 rdr.li.
+rdrct.li.
 rdt.li.
 rdv.li.
 rdx.li.
@@ -53512,7 +53496,6 @@ rollaramp.li.
 rollendruck.li.
 rollerina.li.
 rollermouse.li.
-rollerteam.li.
 rolli.li.
 rollinger.li.
 rollladen.li.
@@ -53826,6 +53809,7 @@ rsnt.li.
 rsnweb.li.
 rsolution.li.
 rsp.li.
+rsps.li.
 rss.li.
 rsschaan.li.
 rst.li.
@@ -54335,7 +54319,6 @@ sagittarius.li.
 saglik.li.
 saglio.li.
 sagmeister.li.
-sagrum.li.
 sah.li.
 sahajananda.li.
 sahara.li.
@@ -55023,7 +55006,6 @@ schaepper.li.
 schaeppi.li.
 schaer.li.
 schaerer.li.
-schaerli.li.
 schaetz.li.
 schaetza.li.
 schaetze.li.
@@ -55053,7 +55035,6 @@ schallplattenboerse.li.
 schallplattenuhr.li.
 schaltanlagen.li.
 schalun.li.
-schalungsmiete.li.
 schalunis.li.
 schaman.li.
 schandfleck.li.
@@ -55610,6 +55591,7 @@ schwank.li.
 schwarmfinanzierung.li.
 schwarmintelligenz.li.
 schwartz.li.
+schwarz-rewo-tr.li.
 schwarz-rezu.li.
 schwarz.li.
 schwarzburg.li.
@@ -55860,7 +55842,6 @@ seat.li.
 seatgeek.li.
 seatofwisdom.li.
 seatpress.li.
-seaturtles.li.
 seayou.li.
 seb.li.
 sebago.li.
@@ -56384,7 +56365,6 @@ sete.li.
 setec.li.
 seth.li.
 setimmo.li.
-setion.li.
 seto.li.
 setor.li.
 setpoint.li.
@@ -57822,7 +57802,6 @@ smartmotionbikes.li.
 smartnerds.li.
 smartnet.li.
 smartnews.li.
-smartnova.li.
 smartpetz.li.
 smartphone-knowhow.li.
 smartphone.li.
@@ -58902,7 +58881,6 @@ spoiler.li.
 spoly.li.
 sponda.li.
 spondu.li.
-sponsoring-amag.li.
 sponsoring.li.
 spontanvegetation.li.
 sponti-bike.li.
@@ -58940,7 +58918,6 @@ sportingbet.li.
 sportintegrity.li.
 sportip.li.
 sportisimo.li.
-sportivo.li.
 sportkidney.li.
 sportkletterhalle.li.
 sportknoepf-unterland.li.
@@ -60015,7 +59992,6 @@ strauss.li.
 strava.li.
 straveller.li.
 strawanzer.li.
-strawberry.li.
 strawberrymilkmob.li.
 strawberrypatch.li.
 strawberrysoftware.li.
@@ -61868,7 +61844,6 @@ tcruggell.li.
 tcs.li.
 tcschaan.li.
 tctriesenberg.li.
-tcu.li.
 tcvaduz.li.
 tcw.li.
 td-account-login.li.
@@ -61960,6 +61935,7 @@ teched.li.
 techem.li.
 techexperts4you.li.
 techflex.li.
+techfoundersgroup.li.
 techgeering.li.
 techinnovationlab.li.
 techinvest.li.
@@ -62063,7 +62039,9 @@ tekronpro.li.
 teksam.li.
 teksamco.li.
 teksoft.li.
+tekt.li.
 tektronix.li.
+tektur.li.
 tekusa.li.
 tel-support.li.
 tel.li.
@@ -62534,6 +62512,7 @@ theelementalgroup.li.
 thefacebook.li.
 thefami.li.
 thefamilyoffice.li.
+thefinalawake.li.
 thefork.li.
 thefoxden.li.
 thefragranceshop.li.
@@ -63833,7 +63812,6 @@ transform.li.
 transformation-breath-mastery.li.
 transformation-consulting.li.
 transformation.li.
-transformationskraft.li.
 transgender.li.
 transgourmet.li.
 transics.li.
@@ -64619,7 +64597,6 @@ tvtriesenberg.li.
 tvu.li.
 tvx.li.
 tvzig.li.
-twanda.li.
 twb.li.
 twc.li.
 tweak.li.
@@ -64732,6 +64709,7 @@ tze.li.
 tzompant.li.
 tzonev.li.
 tzuchi.li.
+u-may.li.
 u-plus.li.
 u-power-group.li.
 u-powergroup.li.
@@ -65057,14 +65035,13 @@ unesco.li.
 unet.li.
 unexpected.li.
 unfall-chirurgie.li.
-unfall-spezialist.li.
 unfall.li.
 unfallchirurgie.li.
-unfallspezialist.li.
 unfallversicherung.li.
 unfortunate.li.
 unfriend.li.
 unfvg.li.
+ung.li.
 ungarn.li.
 ungeimpft.li.
 ungeplant-schwanger.li.
@@ -65278,6 +65255,7 @@ unternehmerlehrgang.li.
 unternehmerschule.li.
 unternehmertag.li.
 unternehmerteam.li.
+unternehmertum.li.
 unternehmerzentrum.li.
 unterrichten.li.
 unterwelt.li.
@@ -66745,7 +66723,6 @@ vita.li.
 vitabalance.li.
 vitaball.li.
 vitabridge.li.
-vitacard.li.
 vitacell.li.
 vitaclic.li.
 vitaclick.li.
@@ -66756,9 +66733,6 @@ vitae.li.
 vitagate.li.
 vitago.li.
 vitagreens.li.
-vitahypo.li.
-vitahypothek.li.
-vitaimmobilien.li.
 vital.li.
 vitalab-luzern.li.
 vitalfeld-therapie.li.
@@ -67129,7 +67103,6 @@ vopla.li.
 vor.li.
 vora.li.
 vorahd.li.
-voralpencup.li.
 voranigo.li.
 vordaecher.li.
 vordermann.li.
@@ -68050,7 +68023,6 @@ weez.li.
 weezbe.li.
 wef.li.
 wefixit.li.
-weg-weisend.li.
 weg.li.
 wegelinag.li.
 wegelinpriv.li.
@@ -70051,7 +70023,6 @@ xn--bhn-sna.li.
 xn--bhnenlicht-9db.li.
 xn--bhnentechnik-dlb.li.
 xn--bib-sla.li.
-xn--bierbrauzubehr-7pb.li.
 xn--bildungsfhrer-4ob.li.
 xn--billionr-6za.li.
 xn--biodiversitt-qcb.li.
@@ -70123,7 +70094,6 @@ xn--bonapptit-g4a.li.
 xn--bongnie-eya.li.
 xn--bonittsanalyse-9hb.li.
 xn--bonittsberichte-4kb.li.
-xn--bonsolcaf-j4a.li.
 xn--br-via.li.
 xn--brandstcke-geb.li.
 xn--brckmann-75a.li.
@@ -70504,7 +70474,6 @@ xn--hus-qla.li.
 xn--huser-gra.li.
 xn--ich-grnde-meine-firma-eic.li.
 xn--ig-biodiversitt-elb.li.
-xn--illycaf-hya.li.
 xn--im-drf-zxa.li.
 xn--immobilienbrse-5pb.li.
 xn--immobilienschtzer-2qb.li.
@@ -70706,7 +70675,6 @@ xn--nge-pla.li.
 xn--nge-qla.li.
 xn--ngele-gra.li.
 xn--nhwerk-bua.li.
-xn--niversite-p9a.li.
 xn--norrna-eya.li.
 xn--notrio-rta.li.
 xn--nr-fka.li.
@@ -70987,6 +70955,7 @@ xn--tndury-partner-vpb.li.
 xn--tndury-wxa.li.
 xn--tonihiltifamilientreuhnderschaft-6yc.li.
 xn--topfhllen-u9a.li.
+xn--tpf-sna.li.
 xn--traumgrt-5za.li.
 xn--tresorraumtr-nlb.li.
 xn--tresorraumtren-qsb.li.
@@ -72236,6 +72205,7 @@ zcash.li.
 zcgoj.li.
 zchf.li.
 zcjze.li.
+zcl.li.
 zcnms.li.
 zco.li.
 zconnect.li.
@@ -72586,6 +72556,7 @@ zigarrenmonarch.li.
 ziger.li.
 ziglio.li.
 zign.li.
+zigy.li.
 zigzag.li.
 zih.li.
 zihan.li.
@@ -72797,6 +72768,7 @@ zollstrasse2.li.
 zollvertrag.li.
 zom.li.
 zomato.li.
+zombie.li.
 zome.li.
 zona-acceso.li.
 zona.li.
