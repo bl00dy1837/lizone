@@ -186,6 +186,7 @@
 112.li.
 114514.li.
 116.li.
+1177.li.
 118.li.
 1188.li.
 118info.li.
@@ -1283,6 +1284,7 @@
 818asn.li.
 818udi.li.
 8249.li.
+828.li.
 8282.li.
 8288.li.
 831.li.
@@ -1897,6 +1899,7 @@ aclean.li.
 aclevion.li.
 acm.li.
 acme-exlab.li.
+acme-mylab.li.
 acme.li.
 acmeexlab.li.
 acmn.li.
@@ -2050,6 +2053,7 @@ adhd-agents.li.
 adhd.li.
 adhesivessystems.li.
 adhoc.li.
+adhs-coach.li.
 adhs.li.
 adhueg.li.
 adi-dassler.li.
@@ -2362,6 +2366,7 @@ aforms.li.
 afp.li.
 afr.li.
 afri.li.
+africa.li.
 africa50.li.
 afrika.li.
 afrique.li.
@@ -4684,9 +4689,6 @@ architekturatelier.li.
 architekturbuero.li.
 architekturhasler.li.
 architekturwao.li.
-architeqtur.li.
-architeqtura.li.
-architeqture.li.
 architool.li.
 archiv-atelier.li.
 archiv.li.
@@ -4708,6 +4710,7 @@ arcotel.li.
 arctic.li.
 arctika.li.
 arctisops.li.
+arctix.li.
 arctos.li.
 arcus.li.
 ard.li.
@@ -5882,7 +5885,6 @@ avolence.li.
 avolta.li.
 avon.li.
 avonaris.li.
-avora.li.
 avoriaz.li.
 avoris.li.
 avorya.li.
@@ -6432,6 +6434,8 @@ balearic-vibes.li.
 balenciaga.li.
 baletus.li.
 balfo.li.
+balgrist-uzh-eth.li.
+balgristuzheth.li.
 bali.li.
 balibaris.li.
 balitus.li.
@@ -7705,6 +7709,7 @@ besondersbegabt.li.
 besoo.li.
 bespoke.li.
 bess-contracting.li.
+bess.li.
 besscontracting.li.
 besseresser.li.
 besserezukunft.li.
@@ -8579,7 +8584,6 @@ bjrkw.li.
 bjrn.li.
 bju.li.
 bjx.li.
-bjyro.li.
 bk99.li.
 bka.li.
 bkb.li.
@@ -10945,6 +10949,7 @@ candy.li.
 candyrush.li.
 candyshop.li.
 cane.li.
+cangshu.li.
 canis.li.
 canisan.li.
 canistrel.li.
@@ -11524,7 +11529,6 @@ cca-bond-fund.li.
 cca.li.
 ccaurl.li.
 ccb.li.
-ccc.li.
 cccc.li.
 cccp.li.
 ccd.li.
@@ -11589,6 +11593,7 @@ ceaseless.li.
 ceb.li.
 cec.li.
 cecchin.li.
+cecco.li.
 cech.li.
 ceci.li.
 cecile.li.
@@ -12904,6 +12909,7 @@ co2cash.li.
 co4.li.
 co88.li.
 coa-vaduz.li.
+coa.li.
 coach.li.
 coaching-adventure.li.
 coaching.li.
@@ -14317,6 +14323,7 @@ cui.li.
 cuics.li.
 cuil.li.
 cuja.li.
+cujes.li.
 cuk.li.
 cuke.li.
 cuke06.li.
@@ -16224,6 +16231,7 @@ dino.li.
 dinstromer.li.
 dinu.li.
 dio.li.
+diomi.li.
 dion.li.
 dior.li.
 dip.li.
@@ -16405,7 +16413,6 @@ djhsa.li.
 dji.li.
 djib.li.
 djj.li.
-djjames.li.
 djkieber.li.
 djlello.li.
 djliechtenstein.li.
@@ -17181,6 +17188,7 @@ drrohr.li.
 drs.li.
 drscarnato.li.
 drschlosser.li.
+drschmid.li.
 drsfk.li.
 drstine.li.
 drsun.li.
@@ -17487,6 +17495,7 @@ dws.li.
 dwx.li.
 dwz.li.
 dwzx.li.
+dxb.li.
 dxcya.li.
 dxnxd.li.
 dxo.li.
@@ -18453,6 +18462,7 @@ elektroautos.li.
 elektrobeck.li.
 elektrofahrzeugfoerderung.li.
 elektroline.li.
+elektromanagement.li.
 elektron.li.
 elektronik.li.
 elektroniker.li.
@@ -20424,6 +20434,7 @@ faktenjagd.li.
 faktiq.li.
 faktorki.li.
 fala.li.
+falatriste.li.
 falco.li.
 falcon.li.
 falcondataprotection.li.
@@ -21069,6 +21080,7 @@ fetz.li.
 feu.li.
 feub.li.
 feuer.li.
+feuerfrauen.li.
 feuergold.li.
 feuerkids.li.
 feuerschale.li.
@@ -22189,6 +22201,7 @@ flusstauchen.li.
 flute.li.
 flutter.li.
 fluuxly.li.
+flux.li.
 fluxance.li.
 fluxer.li.
 flv.li.
@@ -22507,6 +22520,7 @@ forti.li.
 fortigate.li.
 fortina.li.
 fortinet.li.
+fortis-capital.li.
 fortis-esto.li.
 fortis.li.
 fortisesto.li.
@@ -23655,7 +23669,6 @@ gamebox.li.
 gamecloud.li.
 gamedesign.li.
 gamedev.li.
-gamedoithuong.li.
 gameduel.li.
 gameduell.li.
 gamefirst.li.
@@ -23943,7 +23956,6 @@ gcm.li.
 gco.li.
 gconline.li.
 gcorp.li.
-gcp.li.
 gcpokerroom-online.li.
 gcpokerroom.li.
 gcpzj.li.
@@ -25433,6 +25445,7 @@ gou.li.
 goua.li.
 goufrais.li.
 gould.li.
+gourmet-zermatt.li.
 gourmet.li.
 gourmetclub.li.
 gourmetkaffee.li.
@@ -28266,6 +28279,7 @@ hok.li.
 hoknn.li.
 hoko.li.
 hol.li.
+hola-liechtenstein.li.
 holbach.li.
 holbar.li.
 holbrooktaxi.li.
@@ -28522,6 +28536,7 @@ hopeful.li.
 hopf.li.
 hopp.li.
 hoppdrive.li.
+hoppr.li.
 hops.li.
 hor.li.
 horace.li.
@@ -28540,6 +28555,7 @@ horizont.li.
 horizontaleight.li.
 horizontv.li.
 horlacher.li.
+horlicksinwest-69rlicks.li.
 hormann.li.
 hormocenta.li.
 horn.li.
@@ -28975,7 +28991,6 @@ hufundherz.li.
 hug-bodenbelaege.li.
 hug.li.
 hugde.li.
-huge.li.
 hugehalls.li.
 hugentobler.li.
 huger.li.
@@ -29906,6 +29921,7 @@ iman-art.li.
 iman.li.
 imansys.li.
 imash.li.
+imashe.li.
 imation.li.
 imbach.li.
 imber.li.
@@ -30600,6 +30616,7 @@ instagramreels.li.
 instagrid.li.
 install.li.
 installateure.li.
+installationsmanagement.li.
 installsiding.li.
 instance.li.
 instant-test.li.
@@ -32733,6 +32750,7 @@ justeat.li.
 justgo.li.
 justia.li.
 justice.li.
+justicecapital.li.
 justifico.li.
 justimmo.li.
 justin.li.
@@ -33149,8 +33167,6 @@ karosmatic-living.li.
 karosserie-plus.li.
 karosserieplus.li.
 karpf.li.
-karre.li.
-karren.li.
 karrer.li.
 karri.li.
 karriere.li.
@@ -33180,6 +33196,7 @@ kash.li.
 kashi.li.
 kashing.li.
 kasi.li.
+kasim.li.
 kasimir.li.
 kasino.li.
 kaskaso.li.
@@ -33433,7 +33450,6 @@ kendris.li.
 keng.li.
 kenhobo.li.
 kenia.li.
-kennedy.li.
 kenneth.li.
 kenny-banzer.li.
 kenny.li.
@@ -35935,7 +35951,6 @@ lavazzamodomio.li.
 lavazzatabli.li.
 lave.li.
 lavedi.li.
-lavender.li.
 lavera.li.
 lavesco.li.
 lavesko.li.
@@ -39485,6 +39500,7 @@ manfred.li.
 manfredi.li.
 manfredpfeiffer.li.
 mang.li.
+manga-zip.li.
 manga.li.
 mangadai.li.
 mangajikan.li.
@@ -39585,6 +39601,7 @@ mappointcentral.li.
 maps.li.
 maptoons.li.
 maq.li.
+mar-group.li.
 mar-mk.li.
 mar-nautic.li.
 mar.li.
@@ -39654,6 +39671,7 @@ margia.li.
 margin.li.
 marginaa.li.
 margrith.li.
+margroup.li.
 margs.li.
 margvelashvi.li.
 margys.li.
@@ -40742,6 +40760,7 @@ meisterprozesse.li.
 meisterstrasse.li.
 meit.li.
 meixner.li.
+meiyo.li.
 mej.li.
 mek.li.
 meko.li.
@@ -41901,6 +41920,7 @@ mlz.li.
 mm-hs-gmbh.li.
 mm-werke.li.
 mm25.li.
+mm4.li.
 mma-verband.li.
 mma.li.
 mmaf.li.
@@ -41963,6 +41983,7 @@ mnz.li.
 mnzlt.li.
 moa.li.
 moai.li.
+moana.li.
 moao.li.
 moar.li.
 mob.li.
@@ -44758,6 +44779,7 @@ niveau.li.
 nivy.li.
 niwo.li.
 nix.li.
+nixar.li.
 nixx.li.
 niyacon.li.
 niyadesigns.li.
@@ -47322,9 +47344,9 @@ pandacola.li.
 pandas.li.
 pande.li.
 pandemia.li.
-pandex.li.
 pandomo.li.
 pandora.li.
+panel.li.
 panelcontrol.li.
 panellino.li.
 panera.li.
@@ -47997,6 +48019,7 @@ penis.li.
 pennella.li.
 pennie.li.
 penning.li.
+penny.li.
 pennylane.li.
 pennymoney.li.
 pension.li.
@@ -50639,7 +50662,6 @@ pscoat.li.
 psd.li.
 psdbank.li.
 pse.li.
-pseox.li.
 pseudonym.li.
 psg-service.li.
 psg.li.
@@ -50935,6 +50957,7 @@ pwh.li.
 pwlan.li.
 pwn.li.
 pwned.li.
+pwo.li.
 pwp.li.
 pwpartners.li.
 pwr.li.
@@ -52262,6 +52285,7 @@ regenovate.li.
 regent.li.
 regentag.li.
 reggae.li.
+regge.li.
 regie.li.
 regierung-liechtenstein.li.
 regierung.li.
@@ -52580,7 +52604,6 @@ replagal.li.
 replay.li.
 replicarolex.li.
 replif.li.
-reply.li.
 replychef.li.
 repmax.li.
 repo.li.
@@ -52810,6 +52833,7 @@ rfm.li.
 rfnyp.li.
 rforce8.li.
 rfpr.li.
+rft.li.
 rftmo.li.
 rg-racing-sp.li.
 rgb.li.
@@ -53054,7 +53078,6 @@ rikvip1.li.
 ril.li.
 riley.li.
 rili.li.
-rilka.li.
 rimbania.li.
 rimmo.li.
 rimo.li.
@@ -53206,7 +53229,6 @@ rix.li.
 rixin.li.
 riy.li.
 riya.li.
-riyada.li.
 riyadhair.li.
 riz.li.
 riza.li.
@@ -54866,7 +54888,6 @@ sbahnliechtenstein.li.
 sball.li.
 sbb-travel.li.
 sbbinsurance.li.
-sbbpe.li.
 sbbtravel.li.
 sbc.li.
 sbcoaching.li.
@@ -57441,6 +57462,7 @@ sjiwt.li.
 sjj.li.
 sjn.li.
 sjo.li.
+sjoranm.li.
 sjr.li.
 sjs.li.
 sjsyc.li.
@@ -60555,6 +60577,7 @@ supraintelligence.li.
 supramail.li.
 supranet.li.
 supremalogic.li.
+supreme.li.
 suprobox.li.
 supscomp.li.
 supticino.li.
@@ -61643,6 +61666,7 @@ targus.li.
 tarifsuisse.li.
 taris.li.
 tarjem.li.
+tarjetarojatv.li.
 tarjim.li.
 tarkabarka.li.
 tarmo.li.
@@ -62535,6 +62559,7 @@ thecirclematch.li.
 theclimatepledge.li.
 thecloudpeople.li.
 thecommerce.li.
+thecrackstreams.li.
 thedaddy.li.
 theday.li.
 thedetailingmafia.li.
@@ -63558,6 +63583,7 @@ toppreise.li.
 topranking.li.
 toprein.li.
 topreise.li.
+toprestaurantszermatt.li.
 tops.li.
 topsolid.li.
 toptable.li.
@@ -64059,6 +64085,7 @@ treuhandverzeichnis.li.
 treusana.li.
 treusano.li.
 treusys.li.
+trevaux.li.
 treves.li.
 trevicta.li.
 trevida.li.
@@ -64346,6 +64373,7 @@ try.li.
 tryaio.li.
 tryb.li.
 tryggaranti.li.
+tryshortlist.li.
 tryx.li.
 ts24.li.
 tsa-lung.li.
@@ -65009,7 +65037,6 @@ umsonstunddraussen.li.
 umstandsmode.li.
 umsteig.li.
 umts.li.
-umu.li.
 umwelt.li.
 umweltautofoerderung.li.
 umweltbewusstsein.li.
@@ -66274,7 +66301,6 @@ vertriebme.li.
 verus.li.
 verwalt.li.
 verwaltung.li.
-verwoehne-dich-mit-naturkraft.li.
 very.li.
 verygames.li.
 verzascadiver.li.
@@ -70494,6 +70520,7 @@ xn--hrmuschen-x2a9q.li.
 xn--hrn-sna.li.
 xn--hrqualitt-22a4q.li.
 xn--hrschatz-n4a.li.
+xn--hrz-qla.li.
 xn--hrzgschnk-v2ag.li.
 xn--hs-fka.li.
 xn--hs-xka.li.
